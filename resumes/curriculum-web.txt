@@ -1,0 +1,6 @@
+PROFILO PROFESSIONALE
+Web Developer con esperienza nella realizzazione di siti web responsive,
+applicazioni Python e integrazioni API.
+###
+COMPETENZE
+Python, JavaScript, HTML, CSS, database relazionali, Git e deployment.
